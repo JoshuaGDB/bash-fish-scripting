@@ -20,10 +20,8 @@ File	Description
 10_find_directory_and_count_all_files.sh	Counts all regular files in a directory, including subdirectories.
 11_odd_nums_sum.sh	Prints the sum of odd numbers from 1 to 10 (25).
 12_count_sum_start_and_finish.sh	Prints the sum of integers from start to finish (54 to 198 gives 18270).
-Example
-bash
-printf "1 2 3\n" | bash 3_get_three_numbers.sh
-# Сумма: 6
+
+
 Requirements
 
 Bash 4 or newer.
