@@ -24,6 +24,7 @@ bash <script>.sh
 | `10_find_directory_and_count_all_files.sh` | Counts all regular files in a directory, including subdirectories. |
 | `11_odd_nums_sum.sh` | Prints the sum of odd numbers from 1 to 10 (`25`). |
 | `12_count_sum_start_and_finish.sh` | Prints the sum of integers from `start` to `finish` (`54` to `198` gives `18270`). |
+| `ssh_log_analyzer.sh` | Analyzes SSH logs. Check  #SSH_LOG_ANALYZER for more detals.|
 
 ## Example
 
