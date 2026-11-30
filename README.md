@@ -1,6 +1,6 @@
 # bash-fish-scripting
 
-Small Bash exercises for training and automation. Most scripts define a function, call it, and print the result. Scripts `1`, `3`, `4` and `5` read input from the user, so they wait for it when run.
+Bash scripts for training and automation. Most scripts define a function, call it, and print the result. Scripts `1`, `3`, `4` and `5` read input from the user, so they wait for it when run.
 
 Run any script with:
 
