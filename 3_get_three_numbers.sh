@@ -1,8 +1,8 @@
 get_three_numbers() {
-    read -p "Введите 3 числа через пробел: " num1 num2 num3
+    read -p "Enter 3 numbers with space after each: " num1 num2 num3
 
     sum=$(( num1 + num2 + num3 ))
-    echo "Сумма: $sum" 
+    echo "Sum: $sum" 
 }
 
 get_three_numbers
