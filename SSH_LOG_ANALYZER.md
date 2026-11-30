@@ -2,8 +2,6 @@
 
 A Bash script that analyzes SSH logs. It reports failed and successful logins, top IP addresses and usernames, suspicious addresses, and successful logins from addresses that failed earlier. It reads `/var/log/auth.log` or `journalctl`, and prints the result as text, CSV, or JSON.
 
-The script is meant for learning and for analyzing logs on servers you own or are authorized to inspect.
-
 ## Requirements
 
 - Bash 4 or newer.
@@ -155,9 +153,9 @@ fail_by_version,"IPv4",6,-
 - The script loads results through awk and sorting. For very large files (gigabytes), narrow the input first, for example with `journalctl --since`.
 - Top lists and suspicious IPs are computed over the whole input. There is no date filtering yet.
 
-## Possible improvements
+## Improvements to do
 
 - Time-range filtering (`--since`, `--until`).
 - A separate label for IPv4-mapped addresses, distinct from plain IPv4.
 - Writing output to a file with rotation, and scheduled reports via cron.
-- An allowlist of known addresses so your own IPs are not reported as suspicious.
+- An allowlist of known addresses so own IPs are not reported as suspicious.
