@@ -5,6 +5,7 @@ get_name() {
     echo "Hello, $name!"
 
     read -r -t 10 -p "Enter your city and country: " city country
+    city=${city%,}   # drop a comma typed after the city, e.g. "Paris, France"
     echo "You are from $city, $country"
 }
 
