@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 count_sum_start_and_finish() {
     local start=$1
     local finish=$2
@@ -7,7 +9,10 @@ count_sum_start_and_finish() {
         sum=$(( sum + i ))
     done
 
-    echo $sum
+    echo "$sum"
 }
 
-count_sum_start_and_finish 54 198
+# Run only when executed directly, so tests can source this file
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    count_sum_start_and_finish 54 198
+fi

@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 find_directory_and_count_sh() {
     local dir="$1"
 
@@ -17,6 +19,8 @@ find_directory_and_count_sh() {
     echo "$count"
 }
 
-find_directory_and_count_sh /usr/local/bin
-find_directory_and_count_sh /log/bin
-find_directory_and_count_sh "$HOME"
+# Run only when executed directly, so tests can source this file.
+# Usage: 9_find_directory.sh [DIR]   (default: your home directory)
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    find_directory_and_count_sh "${1:-$HOME}"
+fi

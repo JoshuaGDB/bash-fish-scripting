@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 find_directory_and_count_all_files() {
     local dir="$1"
 
@@ -7,13 +9,15 @@ find_directory_and_count_all_files() {
     fi
 
     if [[ ! -d "$dir" ]]; then
-        echo "Errors: '$dir' directory or path does not exist" >&2
+        echo "Error: '$dir' directory or path does not exist" >&2
         return 1
     fi
 
     find "$dir" -type f -print0 | grep -zc .
 }
 
-find_directory_and_count_all_files /usr/local/bin
-find_directory_and_count_all_files /log/bin
-find_directory_and_count_all_files "$HOME"
+# Run only when executed directly, so tests can source this file.
+# Usage: 10_find_directory_and_count_all_files.sh [DIR]   (default: your home directory)
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    find_directory_and_count_all_files "${1:-$HOME}"
+fi

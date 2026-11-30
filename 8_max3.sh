@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 max3() {
     local a=$1
     local b=$2
@@ -15,6 +17,9 @@ max3() {
     echo "$max"
 }
 
-max3 5 8 9
-max3 100 400 677
-max3 99999 493992395295 592592495293992395
+# Run only when executed directly, so tests can source this file
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    max3 5 8 9
+    max3 100 400 677
+    max3 99999 493992395295 592592495293992395
+fi

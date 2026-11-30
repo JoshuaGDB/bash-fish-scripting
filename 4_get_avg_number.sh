@@ -1,8 +1,13 @@
+#!/usr/bin/env bash
+
 get_avg_number() {
-    read -p "Enter 3 numbers with space after each: " num1 num2 num3
+    read -r -p "Enter 3 numbers separated by spaces: " num1 num2 num3
 
     avg=$(( (num1 + num2 + num3) / 3 ))
-    echo "Average number: "$avg 
-} 
+    echo "Average number: $avg"
+}
 
-get_avg_number
+# Run only when executed directly, so tests can source this file
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    get_avg_number
+fi

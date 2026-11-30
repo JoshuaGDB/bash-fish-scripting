@@ -1,7 +1,9 @@
+#!/usr/bin/env bash
+
 output_three_parameters() {
     local a b c
 
-    read -p "Enter 3 numbers with space after each: " a b c
+    read -r -p "Enter 3 numbers separated by spaces: " a b c
 
     local count=0
     [[ -n "$a" ]] && ((count++))
@@ -9,8 +11,10 @@ output_three_parameters() {
     [[ -n "$c" ]] && ((count++))
 
     echo "Received numbers: $a $b $c"
-    echo "Count of numbers: $count" 
-    
+    echo "Count of numbers: $count"
 }
 
-output_three_parameters
+# Run only when executed directly, so tests can source this file
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+    output_three_parameters
+fi
