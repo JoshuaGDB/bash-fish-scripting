@@ -7,7 +7,9 @@ Run any script with:
 bash
 bash <script>.sh
 Scripts
+
 File	Description
+
 1_get_name.sh	Asks for a name and city/country, then prints a greeting. The city prompt times out after 10 seconds.
 2_server_date.sh	Prints the current date. Contains a broken format line, see Known issues.
 3_get_three_numbers.sh	Reads three numbers and prints their sum.
@@ -27,6 +29,7 @@ Requirements
 Bash 4 or newer.
 
 Known issues
+
 2_server_date.sh: date %H %M %S is not valid. Use date "+%H %M %S".
 4_get_median_number.sh: computes the integer average, not the median.
 9_find_directory.sh and 10_find_directory_and_count_all_files.sh: the sample path /log/bin usually does not exist and prints an error. Change it to a real path.
