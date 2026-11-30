@@ -8,8 +8,8 @@ output_three_parameters() {
     [[ -n "$b" ]] && ((count++))
     [[ -n "$c" ]] && ((count++))
 
-    echo "Recieved numbers: $a $b $c"
-    echo "Overall numbers: $count" 
+    echo "Received numbers: $a $b $c"
+    echo "Count of numbers: $count" 
     
 }
 
