@@ -2,7 +2,7 @@ find_directory_and_count_sh() {
     local dir="$1"
 
     if [[ ! -d "$dir" ]]; then
-        echo "Ошибка: '$dir' не директория или путь не существует" >&2
+        echo "Error: '$dir' directory or path does not exist" >&2
         return 1
     fi
 
